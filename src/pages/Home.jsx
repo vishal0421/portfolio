@@ -119,7 +119,7 @@ export default function Home() {
                     Contact Me
                   </Link>
                   <a
-                    href="/resume.pdf"
+                    href="/VISHAL-RESUME.pdf"
                     download
                     className="btn-glass"
                   >
