@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
+import profileImage from '../assets/vishal.jpg';
 import {
   SiReact, SiNodedotjs, SiMongodb, SiJavascript,
   SiTailwindcss, SiExpress, SiGithub
@@ -304,7 +305,7 @@ function HeroPhoto() {
               background: 'linear-gradient(135deg, rgba(0,229,255,0.1), rgba(124,58,237,0.1))',
             }}>
             <img
-              src="/src/assets/vishal.jpg"
+              src={profileImage}
               alt="Vishal Kanzariya"
               className="w-full h-full object-cover object-center"
               onError={(e) => {

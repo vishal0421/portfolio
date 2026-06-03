@@ -4,6 +4,7 @@ import { useRef } from 'react';
 import { FiMapPin, FiMail, FiPhone, FiExternalLink, FiLinkedin } from 'react-icons/fi';
 import { SiGithub } from 'react-icons/si';
 import { personalInfo, education } from '../data';
+import profileImage from '../assets/vishal.jpg';
 
 function FadeIn({ children, delay = 0, className = '' }) {
   const ref = useRef(null);
@@ -46,7 +47,7 @@ export default function About() {
                 <div className="rounded-2xl overflow-hidden aspect-square relative"
                   style={{ background: 'linear-gradient(135deg, rgba(0,229,255,0.06), rgba(124,58,237,0.06))' }}>
                   <img
-                    src="/src/assets/vishal.jpg"
+                    src={profileImage}
                     alt="Vishal Kanzariya"
                     className="w-full h-full object-cover"
                     onError={(e) => {
