@@ -95,7 +95,7 @@ export default function About() {
                 </p>
                 <p className="text-white/40 leading-relaxed text-sm">
                   I'm deeply passionate about writing clean, maintainable code and continuously exploring new technologies.
-                  Currently leveling up my skills while gaining real-world experience at Spectrics Solutions.
+                  Completed a 6-month MERN Stack internship at Spectrics Solutions and continue building modern full-stack web applications using industry-standard technologies.
                 </p>
               </div>
 

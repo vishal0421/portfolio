@@ -8,7 +8,7 @@ export const personalInfo = {
   email: 'kanzariyavishal403@gmail.com',
   linkedin: 'https://linkedin.com/in/vishal0421',
   github: 'https://github.com/vishal0421',
-  summary: `Frontend-focused MERN Stack Developer with hands-on experience building responsive and modern web applications using React.js, JavaScript, Tailwind CSS, Node.js, Express.js and MongoDB. Passionate about crafting seamless user experiences with clean, efficient code.`,
+  summary: `Frontend-focused MERN Stack Developer and BCA Graduate with 6 months of industry internship experience. Skilled in React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB and REST API integration. Built multiple full-stack and frontend applications with authentication, responsive UI and modern development practices. Actively seeking Frontend Developer, React Developer and MERN Stack Developer opportunities.`,
 };
 
 // Skills
@@ -75,7 +75,7 @@ export const experiences = [
     duration: 'Dec 2025 – Present',
     location: 'Ahmedabad, Gujarat',
     type: 'Internship',
-    description: 'Working as a MERN Stack Intern, contributing to full-stack web development projects using React.js, Node.js, Express.js, and MongoDB.',
+   description: 'Completed a 6-month MERN Stack internship, contributing to full-stack web applications using React.js, Node.js, Express.js, MongoDB, Redux Toolkit and REST APIs.',
     responsibilities: [
       'Developed responsive frontend interfaces using React.js and Tailwind CSS',
       'Built RESTful APIs with Node.js and Express.js',
@@ -175,15 +175,16 @@ features: [
 ];
 // Education
 export const education = [
-  {
-    id: 1,
-    degree: 'Bachelor of Computer Applications (BCA)',
-    institution: 'Shree C U Shah College of Commerce Management & Computer Education',
-    duration: '2023 – Present',
-    location: 'Surendranagar, Gujarat',
-    status: 'ongoing',
-    color: '#00e5ff',
-  },
+ {
+  id: 1,
+  degree: 'Bachelor of Computer Applications (BCA)',
+  institution: 'Shree C U Shah College of Commerce Management & Computer Education',
+  duration: '2023 – 2026',
+  percentage: '68.61% | First Class | CGPA: 6.82',
+  location: 'Surendranagar, Gujarat',
+  status: 'completed',
+  color: '#00e5ff',
+},
   {
     id: 2,
     degree: '12th Commerce',
